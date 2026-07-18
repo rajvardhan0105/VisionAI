@@ -1,6 +1,6 @@
----
-title: VeloxAI Vision 2.0
-emoji: 🌍
+﻿---
+title: VisionAI 2.0
+emoji: ðŸŒ
 colorFrom: purple
 colorTo: blue
 sdk: gradio
@@ -11,28 +11,28 @@ license: mit
 short_description: Image to Caption
 ---
 
-# VeloxAI Vision 2.0 — Realtime Vision Assistant for Blind & Low-Vision Users
+# VisionAI 2.0 â€” Realtime Vision Assistant for Blind & Low-Vision Users
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Gradio](https://img.shields.io/badge/Gradio-6.x-orange)](https://gradio.app)
 [![Model: Florence-2](https://img.shields.io/badge/Model-Florence--2--base-purple)](https://huggingface.co/microsoft/Florence-2-base)
 
-**VeloxAI Vision** is an accessible, real-time vision assistant that helps blind and low-vision users understand their surroundings through AI-powered image captioning and text-to-speech. Point a webcam at the world, and VeloxAI Vision describes what it sees — out loud.
+**VisionAI** is an accessible, real-time vision assistant that helps blind and low-vision users understand their surroundings through AI-powered image captioning and text-to-speech. Point a webcam at the world, and VisionAI describes what it sees â€” out loud.
 
 ---
 
 ## Features
 
-- **Instant scene description** — Press `D` or click *Describe Now* to hear what the camera sees
-- **Realtime mode** — Auto-describes the scene every 3 seconds; skips unchanged frames using perceptual hashing (dHash)
-- **5 vision tasks** — Quick Caption, Describe Scene, Detailed Description, OCR (text reading), and Object Detection with spatial positions (left / center / right)
-- **Natural-sounding TTS** — Powered by Microsoft Edge TTS with 10 voice options across US, UK, Australia, and India
-- **Image upload support** — Upload a photo from disk for immediate description
-- **Repeat last description** — Press `P` to replay the last audio at any time
-- **Accessible UI** — Font size controls (A / A+ / A++), high-contrast toggle, full keyboard shortcuts, and ARIA live regions for screen-reader compatibility
-- **Session statistics** — Track manual describes, realtime captures, and history
-- **Smart scene-change detection** — Only re-describes when the scene actually changes, saving compute and reducing audio fatigue
-- **GPU & CPU support** — Auto-detects CUDA, MPS (Apple Silicon), or CPU; optimized dtype per device
+- **Instant scene description** â€” Press `D` or click *Describe Now* to hear what the camera sees
+- **Realtime mode** â€” Auto-describes the scene every 3 seconds; skips unchanged frames using perceptual hashing (dHash)
+- **5 vision tasks** â€” Quick Caption, Describe Scene, Detailed Description, OCR (text reading), and Object Detection with spatial positions (left / center / right)
+- **Natural-sounding TTS** â€” Powered by Microsoft Edge TTS with 10 voice options across US, UK, Australia, and India
+- **Image upload support** â€” Upload a photo from disk for immediate description
+- **Repeat last description** â€” Press `P` to replay the last audio at any time
+- **Accessible UI** â€” Font size controls (A / A+ / A++), high-contrast toggle, full keyboard shortcuts, and ARIA live regions for screen-reader compatibility
+- **Session statistics** â€” Track manual describes, realtime captures, and history
+- **Smart scene-change detection** â€” Only re-describes when the scene actually changes, saving compute and reducing audio fatigue
+- **GPU & CPU support** â€” Auto-detects CUDA, MPS (Apple Silicon), or CPU; optimized dtype per device
 
 ---
 
@@ -45,7 +45,7 @@ short_description: Image to Caption
 | `P` | Repeat the last description |
 | `Esc` | Stop all audio and exit realtime mode |
 
-> Shortcuts work globally — no need to focus any UI element first. They are disabled while typing in text fields.
+> Shortcuts work globally â€” no need to focus any UI element first. They are disabled while typing in text fields.
 
 ---
 
@@ -71,16 +71,16 @@ The spatial positions (left / center / right) are computed from Florence-2's bou
 
 | Voice | Locale | Gender |
 |-------|--------|--------|
-| Aria — Female, US | `en-US` | Female |
-| Guy — Male, US | `en-US` | Male |
-| Jenny — Female, US | `en-US` | Female |
-| Sonia — Female, UK | `en-GB` | Female |
-| Ryan — Male, UK | `en-GB` | Male |
-| Emily — Female, Australia | `en-AU` | Female |
-| William — Male, Australia | `en-AU` | Male |
-| Natasha — Female, Australia | `en-AU` | Female |
-| Swara — Female, India (Hindi) | `hi-IN` | Female |
-| Madhur — Male, India (Hindi) | `hi-IN` | Male |
+| Aria â€” Female, US | `en-US` | Female |
+| Guy â€” Male, US | `en-US` | Male |
+| Jenny â€” Female, US | `en-US` | Female |
+| Sonia â€” Female, UK | `en-GB` | Female |
+| Ryan â€” Male, UK | `en-GB` | Male |
+| Emily â€” Female, Australia | `en-AU` | Female |
+| William â€” Male, Australia | `en-AU` | Male |
+| Natasha â€” Female, Australia | `en-AU` | Female |
+| Swara â€” Female, India (Hindi) | `hi-IN` | Female |
+| Madhur â€” Male, India (Hindi) | `hi-IN` | Male |
 
 ---
 
@@ -121,9 +121,9 @@ The spatial positions (left / center / right) are computed from Florence-2's bou
                               +----------------------+     |
 ```
 
-**Scene-change detection** uses dHash (difference hash) with a configurable Hamming-distance threshold (`SCENE_THRESHOLD = 0.10`). If the new frame is >=90% similar to the previous one, the inference is skipped — reducing unnecessary compute and audio fatigue.
+**Scene-change detection** uses dHash (difference hash) with a configurable Hamming-distance threshold (`SCENE_THRESHOLD = 0.10`). If the new frame is >=90% similar to the previous one, the inference is skipped â€” reducing unnecessary compute and audio fatigue.
 
-**Dedicated TTS event loop** — Edge-TTS runs on its own asyncio event loop in a background thread, so speech generation never blocks the vision model or the UI.
+**Dedicated TTS event loop** â€” Edge-TTS runs on its own asyncio event loop in a background thread, so speech generation never blocks the vision model or the UI.
 
 ---
 
@@ -134,7 +134,7 @@ The spatial positions (left / center / right) are computed from Florence-2's bou
 ```bash
 # 1. Clone
 git clone <your-repo-url>
-cd VeloxAI-Vision
+cd VisionAI
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -184,7 +184,7 @@ All tunable constants live in the `Config` class at the top of `app.py`:
 
 ## Accessibility Design
 
-VeloxAI Vision is built with accessibility as a first-class concern:
+VisionAI is built with accessibility as a first-class concern:
 
 | Feature | Implementation |
 |---------|---------------|
@@ -206,10 +206,10 @@ VeloxAI Vision is built with accessibility as a first-class concern:
 
 ```
 .
-├── app.py              # Main Gradio application
-├── requirements.txt    # Python dependencies
-├── README.md           # This file
-└── LICENSE             # MIT License
+â”œâ”€â”€ app.py              # Main Gradio application
+â”œâ”€â”€ requirements.txt    # Python dependencies
+â”œâ”€â”€ README.md           # This file
+â””â”€â”€ LICENSE             # MIT License
 ```
 
 ### Adding a new voice
@@ -219,7 +219,7 @@ Add an entry to `VOICE_MAP` in `app.py`:
 ```python
 VOICE_MAP = {
     # ... existing voices ...
-    "New Voice — Female, CA": "en-CA-ClaraNeural",
+    "New Voice â€” Female, CA": "en-CA-ClaraNeural",
 }
 ```
 
@@ -236,13 +236,13 @@ Find available voices with `edge-tts --list-voices`.
 
 ## Model
 
-[Microsoft Florence-2-base](https://huggingface.co/microsoft/Florence-2-base) — a unified vision-language model that handles captioning, OCR, and object detection through task-specific prompt tokens. Runs in `float16` on CUDA and `float32` on CPU/MPS.
+[Microsoft Florence-2-base](https://huggingface.co/microsoft/Florence-2-base) â€” a unified vision-language model that handles captioning, OCR, and object detection through task-specific prompt tokens. Runs in `float16` on CUDA and `float32` on CPU/MPS.
 
 ---
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+MIT â€” see [LICENSE](LICENSE) for details.
 
 ---
 
@@ -253,5 +253,7 @@ MIT — see [LICENSE](LICENSE) for details.
 - [Gradio](https://gradio.app) for the accessible web UI framework
 - [Hugging Face](https://huggingface.co) for model hosting and Spaces infrastructure
 - [Transformers](https://github.com/huggingface/transformers) for the model inference pipeline
+#   V e l o x A I - V i s i o n  
+ 
 #   V e l o x A I - V i s i o n  
  
