@@ -1,3 +1,16 @@
+---
+title: VisionAI v2.0
+emoji: 👁️
+colorFrom: purple
+colorTo: blue
+sdk: gradio
+sdk_version: 6.17.3
+app_file: app.py
+pinned: true
+license: mit
+short_description: Realtime Vision Assistant for Blind & Low-Vision Users
+---
+
 <div align="center">
   <h1>👁️ VisionAI v2.0</h1>
   <p><strong>Realtime Vision Assistant for Blind & Low-Vision Users</strong></p>
