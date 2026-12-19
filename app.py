@@ -1151,7 +1151,7 @@ if __name__ == "__main__":
         demo.launch(
             server_name=CONFIG.DEFAULT_SERVER_NAME,
             server_port=launch_port,
-            inbrowser=True,
+            inbrowser=not bool(os.getenv("SPACE_ID")),
             share=CONFIG.SHARE,
             debug=CONFIG.DEBUG,
             show_error=True,
