@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-and-syntax:
+    name: Syntax & Structure Check (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Verify Python syntax across project
+        run: python -m compileall -q app.py visionai tests
+
+      - name: Check no restricted or stray files are tracked
+        run: |
+          python -c "
+          import subprocess, sys
+          tracked = subprocess.check_output(['git', 'ls-files'], text=True).splitlines()
+          blocked = [f for f in tracked if f.endswith('.bak') or f.endswith('.env') or f.endswith('.pdf')]
+          if blocked:
+              print('Blocked files found in git index:', blocked)
+              sys.exit(1)
+          print(f'Verified {len(tracked)} tracked files are clean.')
+          "

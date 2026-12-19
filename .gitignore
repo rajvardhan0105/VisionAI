@@ -14,21 +14,32 @@ build/
 eggs/
 *.egg
 
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
 # Virtual environments
 venv/
 .venv/
 env/
 
-# IDE
+# IDE & Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+*.bak
 
-# OS
+# OS metadata
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Logs & generated session exports
+*.log
+visionai_report_*.html
 
 # Model cache (large files)
 *.bin
@@ -39,3 +50,7 @@ desktop.ini
 # Temp audio files
 *.mp3
 *.wav
+
+# Local-only private documents (excluded from repository)
+VisionAI_Software_Engineering_Report.md
+VisionAI_Viva_Questions.pdf

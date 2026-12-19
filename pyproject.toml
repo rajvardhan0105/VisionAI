@@ -1,0 +1,48 @@
+[project]
+name = "visionai"
+version = "2.0.0"
+description = "Multimodal assistive vision studio combining Florence-2, RapidOCR PP-OCRv4, adaptive OpenCV preprocessing, ego-centric spatial radar, and dual-mode neural/offline speech synthesis."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+keywords = [
+    "computer-vision",
+    "assistive-technology",
+    "accessibility",
+    "florence-2",
+    "ocr",
+    "gradio",
+    "text-to-speech",
+    "spatial-analysis",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "integration: tests that load pretrained vision models or launch UI blocks",
+]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+exclude = [".venv", "venv", "__pycache__", "docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
