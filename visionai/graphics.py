@@ -135,9 +135,9 @@ def render_standby_hud() -> Image.Image:
 
     # Top & Bottom HUD bars with brand mark
     draw.rectangle([0, 0, w, 40], fill=(6, 11, 22, 230))
-    draw.polygon([(14, 20), (24, 11), (34, 20), (24, 29)], fill=(245, 158, 11, 255))
-    draw.polygon([(18, 20), (24, 15), (30, 20), (24, 25)], fill=(11, 18, 32, 255))
-    draw.ellipse([22, 18, 26, 22], fill=(253, 224, 71, 255))
+    draw.polygon([(14, 20), (24, 11), (34, 20), (24, 29)], fill=(34, 211, 238, 255))
+    draw.polygon([(18, 20), (24, 15), (30, 20), (24, 25)], fill=(9, 18, 36, 255))
+    draw.ellipse([22, 18, 26, 22], fill=(165, 180, 252, 255))
     draw.text((44, 11), "VISIONAI HUD  |  STATUS: STANDBY  |  CAMERA & UPLOAD READY  |  HOTKEYS: [D] [N] [O] [R] [V]", fill=(186, 230, 253, 255), font=f_md)
     draw.rectangle([0, h - 42, w, h], fill=(6, 11, 22, 230))
     draw.text((16, h - 29), "10-11h LEFT CORRIDOR            |            12h CENTER CORRIDOR            |            1-2h RIGHT CORRIDOR", fill=(148, 163, 184, 255), font=f_sm)

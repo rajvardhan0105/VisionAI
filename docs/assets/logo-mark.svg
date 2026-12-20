@@ -1,29 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none" role="img" aria-label="VisionAI Logo Mark">
   <defs>
-    <linearGradient id="vaiTop" x1="14" y1="36" x2="106" y2="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ea580c"/>
-      <stop offset="48%" stop-color="#f59e0b"/>
-      <stop offset="100%" stop-color="#fde047"/>
+    <!-- Upper ribbon: deep electric blue -> luminous cyan -> indigo -->
+    <linearGradient id="vaiBlueTop" x1="14" y1="36" x2="106" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="48%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#818cf8"/>
     </linearGradient>
-    <linearGradient id="vaiBot" x1="14" y1="64" x2="106" y2="84" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#fde047"/>
-      <stop offset="52%" stop-color="#f59e0b"/>
-      <stop offset="100%" stop-color="#ea580c"/>
+    <!-- Lower ribbon (180° symmetric polarity): bright indigo -> luminous cyan -> electric blue -->
+    <linearGradient id="vaiBlueBot" x1="14" y1="64" x2="106" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="52%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0284c7"/>
     </linearGradient>
-    <linearGradient id="vaiEye" x1="36" y1="48" x2="84" y2="72" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f97316"/>
-      <stop offset="50%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#fde047"/>
+    <!-- Central eye diamond gradient -->
+    <linearGradient id="vaiBlueEye" x1="36" y1="48" x2="84" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
     </linearGradient>
   </defs>
 
-  <path d="M12 46 L60 15 L108 46 L108 55 L96 63 L85 55 L95 48 L60 26 L26 48 Z" fill="url(#vaiTop)" stroke="url(#vaiTop)" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M108 74 L60 105 L12 74 L12 65 L24 57 L35 65 L25 72 L60 94 L94 72 Z" fill="url(#vaiBot)" stroke="url(#vaiBot)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M12 46 L60 15 L108 46 L108 55 L96 63 L85 55 L95 48 L60 26 L26 48 Z" fill="url(#vaiBlueTop)" stroke="url(#vaiBlueTop)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M108 74 L60 105 L12 74 L12 65 L24 57 L35 65 L25 72 L60 94 L94 72 Z" fill="url(#vaiBlueBot)" stroke="url(#vaiBlueBot)" stroke-width="2" stroke-linejoin="round"/>
 
-  <!-- Uniform negative-space moat separating the interlocking ribbons from the eye -->
+  <!-- Uniform negative-space moat separating ribbons from the central eye -->
   <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="none" stroke="#0b1220" stroke-width="7.5" stroke-linejoin="round"/>
-  <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="url(#vaiEye)" stroke="url(#vaiEye)" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="url(#vaiBlueEye)" stroke="url(#vaiBlueEye)" stroke-width="1.8" stroke-linejoin="round"/>
   <path d="M42 60 L60 48.5 L78 60 L60 71.5 Z" fill="#0b1220"/>
-  <circle cx="60" cy="60" r="6.2" fill="url(#vaiEye)"/>
+  <circle cx="60" cy="60" r="6.2" fill="url(#vaiBlueEye)"/>
   <circle cx="60" cy="60" r="2.6" fill="#0b1220"/>
 </svg>

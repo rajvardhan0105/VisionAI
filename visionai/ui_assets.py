@@ -207,12 +207,12 @@ body.hc .vai-hero-title {
     height: 44px;
     flex-shrink: 0;
     border-radius: 12px;
-    background: linear-gradient(135deg, #131c31, #070d1a);
-    border: 1px solid rgba(245, 158, 11, 0.45);
+    background: linear-gradient(135deg, #0f1b33, #060b16);
+    border: 1px solid rgba(34, 211, 238, 0.45);
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 0 18px rgba(245, 158, 11, 0.16);
+    box-shadow: 0 0 18px rgba(34, 211, 238, 0.18);
 }
 .vai-brand-block {
     display: flex;

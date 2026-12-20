@@ -637,19 +637,19 @@ def build_ui() -> gr.Blocks:
                     <svg width="32" height="32" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <defs>
                             <linearGradient id="hdrVaiTop" x1="14" y1="36" x2="106" y2="56" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#ea580c"/>
-                                <stop offset="48%" stop-color="#f59e0b"/>
-                                <stop offset="100%" stop-color="#fde047"/>
+                                <stop offset="0%" stop-color="#0284c7"/>
+                                <stop offset="48%" stop-color="#22d3ee"/>
+                                <stop offset="100%" stop-color="#818cf8"/>
                             </linearGradient>
                             <linearGradient id="hdrVaiBot" x1="14" y1="64" x2="106" y2="84" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#fde047"/>
-                                <stop offset="52%" stop-color="#f59e0b"/>
-                                <stop offset="100%" stop-color="#ea580c"/>
+                                <stop offset="0%" stop-color="#818cf8"/>
+                                <stop offset="52%" stop-color="#22d3ee"/>
+                                <stop offset="100%" stop-color="#0284c7"/>
                             </linearGradient>
                             <linearGradient id="hdrVaiEye" x1="36" y1="48" x2="84" y2="72" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#f97316"/>
-                                <stop offset="50%" stop-color="#fbbf24"/>
-                                <stop offset="100%" stop-color="#fde047"/>
+                                <stop offset="0%" stop-color="#0ea5e9"/>
+                                <stop offset="50%" stop-color="#38bdf8"/>
+                                <stop offset="100%" stop-color="#a5b4fc"/>
                             </linearGradient>
                         </defs>
                         <path d="M12 46 L60 15 L108 46 L108 55 L96 63 L85 55 L95 48 L60 26 L26 48 Z" fill="url(#hdrVaiTop)" stroke="url(#hdrVaiTop)" stroke-width="2" stroke-linejoin="round"/>

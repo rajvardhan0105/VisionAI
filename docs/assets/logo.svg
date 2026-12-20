@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" fill="none" role="img" aria-label="VisionAI Logo">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="160" y2="160" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#131c31"/>
-      <stop offset="100%" stop-color="#070d1a"/>
+      <stop offset="0%" stop-color="#0f1b33"/>
+      <stop offset="100%" stop-color="#060b16"/>
     </linearGradient>
     <linearGradient id="rimGrad" x1="0" y1="0" x2="160" y2="160" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.78"/>
-      <stop offset="50%" stop-color="#fde047" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#ea580c" stop-opacity="0.78"/>
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.82"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.82"/>
     </linearGradient>
     <radialGradient id="glowBg" cx="50%" cy="50%" r="54%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="vaiTop" x1="14" y1="36" x2="106" y2="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ea580c"/>
-      <stop offset="48%" stop-color="#f59e0b"/>
-      <stop offset="100%" stop-color="#fde047"/>
+    <linearGradient id="vaiBlueTop" x1="14" y1="36" x2="106" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="48%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#818cf8"/>
     </linearGradient>
-    <linearGradient id="vaiBot" x1="14" y1="64" x2="106" y2="84" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#fde047"/>
-      <stop offset="52%" stop-color="#f59e0b"/>
-      <stop offset="100%" stop-color="#ea580c"/>
+    <linearGradient id="vaiBlueBot" x1="14" y1="64" x2="106" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="52%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0284c7"/>
     </linearGradient>
-    <linearGradient id="vaiEye" x1="36" y1="48" x2="84" y2="72" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f97316"/>
-      <stop offset="50%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#fde047"/>
+    <linearGradient id="vaiBlueEye" x1="36" y1="48" x2="84" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
     </linearGradient>
   </defs>
 
@@ -34,12 +34,12 @@
   <rect x="2" y="2" width="156" height="156" rx="34" fill="url(#glowBg)"/>
 
   <g transform="translate(20 20)">
-    <path d="M12 46 L60 15 L108 46 L108 55 L96 63 L85 55 L95 48 L60 26 L26 48 Z" fill="url(#vaiTop)" stroke="url(#vaiTop)" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M108 74 L60 105 L12 74 L12 65 L24 57 L35 65 L25 72 L60 94 L94 72 Z" fill="url(#vaiBot)" stroke="url(#vaiBot)" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="none" stroke="#0d1527" stroke-width="7.5" stroke-linejoin="round"/>
-    <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="url(#vaiEye)" stroke="url(#vaiEye)" stroke-width="1.8" stroke-linejoin="round"/>
-    <path d="M42 60 L60 48.5 L78 60 L60 71.5 Z" fill="#0d1527"/>
-    <circle cx="60" cy="60" r="6.2" fill="url(#vaiEye)"/>
-    <circle cx="60" cy="60" r="2.6" fill="#0d1527"/>
+    <path d="M12 46 L60 15 L108 46 L108 55 L96 63 L85 55 L95 48 L60 26 L26 48 Z" fill="url(#vaiBlueTop)" stroke="url(#vaiBlueTop)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M108 74 L60 105 L12 74 L12 65 L24 57 L35 65 L25 72 L60 94 L94 72 Z" fill="url(#vaiBlueBot)" stroke="url(#vaiBlueBot)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="none" stroke="#091224" stroke-width="7.5" stroke-linejoin="round"/>
+    <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="url(#vaiBlueEye)" stroke="url(#vaiBlueEye)" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M42 60 L60 48.5 L78 60 L60 71.5 Z" fill="#091224"/>
+    <circle cx="60" cy="60" r="6.2" fill="url(#vaiBlueEye)"/>
+    <circle cx="60" cy="60" r="2.6" fill="#091224"/>
   </g>
 </svg>
