@@ -203,16 +203,16 @@ body.hc .vai-hero-title {
     gap: 13px;
 }
 .vai-logo-mark {
-    width: 42px;
-    height: 42px;
+    width: 44px;
+    height: 44px;
     flex-shrink: 0;
-    border-radius: 11px;
-    background: linear-gradient(135deg, rgba(14, 165, 233, 0.18), rgba(99, 102, 241, 0.22));
-    border: 1px solid rgba(34, 211, 238, 0.35);
+    border-radius: 12px;
+    background: linear-gradient(135deg, #131c31, #070d1a);
+    border: 1px solid rgba(245, 158, 11, 0.45);
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 0 18px rgba(34, 211, 238, 0.14);
+    box-shadow: 0 0 18px rgba(245, 158, 11, 0.16);
 }
 .vai-brand-block {
     display: flex;
@@ -897,12 +897,12 @@ HEAD_SCRIPTS = r"""
             if (window.voiceAssistantActive) {
                 btn.classList.add('active');
                 btn.setAttribute('aria-pressed', 'true');
-                btn.innerHTML = '🎙️ Voice: ON (V)';
+                btn.innerHTML = 'Voice: ON (V)';
                 if (banner) banner.style.display = 'flex';
             } else {
                 btn.classList.remove('active');
                 btn.setAttribute('aria-pressed', 'false');
-                btn.innerHTML = '🎙️ Voice Assistant (V)';
+                btn.innerHTML = 'Voice Assistant (V)';
                 if (banner) banner.style.display = 'none';
             }
         }

@@ -8,8 +8,10 @@
   <meta property="og:title" content="VisionAI v2.0.0 — Multimodal Assistive Vision Studio" />
   <meta property="og:description" content="Real-time scene intelligence, confidence-gated hybrid OCR, spatial hazard radar, and dual-mode voice narration." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/hud_preview.png" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1326'/%3E%3Cpath d='M10 32C16 21 24 16 32 16s16 5 22 16c-6 11-14 16-22 16S16 43 10 32Z' fill='none' stroke='%2322d3ee' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='8' fill='none' stroke='%23a5b4fc' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%2322d3ee'/%3E%3C/svg%3E" />
+  <meta property="og:image" content="assets/logo-512.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/logo-512.png" />
   <style>
     :root {
       --bg: #050a14;
@@ -82,13 +84,14 @@
       letter-spacing: -0.02em;
     }
     .brand-icon {
-      width: 34px;
-      height: 34px;
+      width: 36px;
+      height: 36px;
       border-radius: 10px;
       display: grid;
       place-items: center;
-      background: linear-gradient(135deg, rgba(14, 165, 233, 0.2), rgba(99, 102, 241, 0.24));
-      border: 1px solid rgba(34, 211, 238, 0.36);
+      background: linear-gradient(135deg, #131c31, #070d1a);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.14);
     }
     .version-pill {
       font-family: Consolas, ui-monospace, monospace;
@@ -530,11 +533,7 @@
     <div class="container nav-inner">
       <a class="brand" href="#top" aria-label="VisionAI home">
         <span class="brand-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-            <path d="M2 12C4.5 7.5 8 5.25 12 5.25C16 5.25 19.5 7.5 22 12C19.5 16.5 16 18.75 12 18.75C8 18.75 4.5 16.5 2 12Z" stroke="#22d3ee" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="12" cy="12" r="3.4" stroke="#a5b4fc" stroke-width="1.9"/>
-            <circle cx="12" cy="12" r="1.3" fill="#22d3ee"/>
-          </svg>
+          <img src="assets/logo-mark.svg" alt="" width="28" height="28" />
         </span>
         <span>VisionAI</span>
         <span class="version-pill">v2.0.0</span>

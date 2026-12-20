@@ -5,22 +5,38 @@
       <stop offset="55%" stop-color="#0b1326"/>
       <stop offset="100%" stop-color="#080d1d"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(25) scale(520 260)">
-      <stop stop-color="#0ea5e9" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    <radialGradient id="glowAmber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(155 105) rotate(12) scale(430 220)">
+      <stop stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 230) rotate(-15) scale(520 260)">
-      <stop stop-color="#6366f1" stop-opacity="0.24"/>
-      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 220) rotate(-15) scale(520 260)">
+      <stop stop-color="#0ea5e9" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="titleGrad" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#bae6fd"/>
-      <stop offset="100%" stop-color="#a5b4fc"/>
+      <stop offset="58%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#fb923c"/>
     </linearGradient>
-    <linearGradient id="logoStroke" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#818cf8"/>
+    <linearGradient id="rimGrad" x1="0" y1="0" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fde047" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="vaiTop" x1="14" y1="36" x2="106" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="48%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="vaiBot" x1="14" y1="64" x2="106" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="52%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="vaiEye" x1="36" y1="48" x2="84" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fde047"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-opacity="0.45" stroke-width="1"/>
@@ -29,38 +45,44 @@
 
   <rect width="1280" height="280" rx="18" fill="url(#bg)"/>
   <rect width="1280" height="280" rx="18" fill="url(#grid)"/>
-  <rect width="1280" height="280" rx="18" fill="url(#glowCyan)"/>
+  <rect width="1280" height="280" rx="18" fill="url(#glowAmber)"/>
   <rect width="1280" height="280" rx="18" fill="url(#glowIndigo)"/>
-  <rect x="0.75" y="0.75" width="1278.5" height="278.5" rx="17.25" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="278.5" rx="17.25" stroke="#f59e0b" stroke-opacity="0.28" stroke-width="1.5"/>
 
-  <!-- Decorative subtle radar reticle on right -->
+  <!-- Subtle radar reticle on right -->
   <g transform="translate(1065 140)" opacity="0.55">
-    <circle r="105" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1.2"/>
-    <circle r="72" stroke="#818cf8" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="6 6"/>
-    <circle r="38" stroke="#22d3ee" stroke-opacity="0.38" stroke-width="1.2"/>
+    <circle r="105" stroke="#f59e0b" stroke-opacity="0.20" stroke-width="1.2"/>
+    <circle r="72" stroke="#22d3ee" stroke-opacity="0.26" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <circle r="38" stroke="#f59e0b" stroke-opacity="0.34" stroke-width="1.2"/>
     <line x1="-122" y1="0" x2="122" y2="0" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1"/>
     <line x1="0" y1="-118" x2="0" y2="118" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1"/>
-    <path d="M 0 0 L -54 -90 A 105 105 0 0 1 54 -90 Z" fill="#22d3ee" fill-opacity="0.08"/>
+    <path d="M 0 0 L -54 -90 A 105 105 0 0 1 54 -90 Z" fill="#f59e0b" fill-opacity="0.08"/>
     <circle cx="-26" cy="-48" r="5" fill="#22d3ee"/>
     <circle cx="34" cy="-32" r="4" fill="#10b981"/>
-    <circle cx="-6" cy="-18" r="5.5" fill="#f43f5e"/>
+    <circle cx="-6" cy="-18" r="5.5" fill="#fbbf24"/>
     <circle cx="0" cy="0" r="4" fill="#e2e8f0"/>
   </g>
 
-  <!-- Brand Icon Mark -->
-  <g transform="translate(72 72)">
-    <rect width="68" height="68" rx="16" fill="#0d172b" stroke="url(#logoStroke)" stroke-width="1.8"/>
-    <path d="M12 34C17.5 24 25.5 19 34 19C42.5 19 50.5 24 56 34C50.5 44 42.5 49 34 49C25.5 49 17.5 44 12 34Z" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="34" cy="34" r="8" stroke="#a5b4fc" stroke-width="2.4"/>
-    <circle cx="34" cy="34" r="3" fill="#22d3ee"/>
+  <!-- Redesigned VisionAI Hexagon-Eye Brand Mark -->
+  <g transform="translate(72 68)">
+    <rect width="74" height="74" rx="18" fill="#0c1528" stroke="url(#rimGrad)" stroke-width="1.8"/>
+    <g transform="translate(7 7) scale(0.5)">
+      <path d="M12 46 L60 15 L108 46 L108 55 L96 63 L85 55 L95 48 L60 26 L26 48 Z" fill="url(#vaiTop)" stroke="url(#vaiTop)" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M108 74 L60 105 L12 74 L12 65 L24 57 L35 65 L25 72 L60 94 L94 72 Z" fill="url(#vaiBot)" stroke="url(#vaiBot)" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="none" stroke="#0c1528" stroke-width="7.5" stroke-linejoin="round"/>
+      <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="url(#vaiEye)" stroke="url(#vaiEye)" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M42 60 L60 48.5 L78 60 L60 71.5 Z" fill="#0c1528"/>
+      <circle cx="60" cy="60" r="6.2" fill="url(#vaiEye)"/>
+      <circle cx="60" cy="60" r="2.6" fill="#0c1528"/>
+    </g>
   </g>
 
   <!-- Title & Subtitle -->
-  <text x="162" y="114" fill="url(#titleGrad)" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">VisionAI</text>
-  <rect x="386" y="83" width="76" height="28" rx="14" fill="#0e223d" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.2"/>
-  <text x="424" y="102" text-anchor="middle" fill="#67e8f9" font-family="Consolas, ui-monospace, monospace" font-size="13.5" font-weight="700">v2.0.0</text>
+  <text x="168" y="114" fill="url(#titleGrad)" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">VisionAI</text>
+  <rect x="392" y="83" width="76" height="28" rx="14" fill="#1c1917" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="430" y="102" text-anchor="middle" fill="#fde047" font-family="Consolas, ui-monospace, monospace" font-size="13.5" font-weight="700">v2.0.0</text>
 
-  <text x="164" y="148" fill="#cbd5e1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="20" font-weight="500">Multimodal Assistive Vision Studio</text>
+  <text x="170" y="148" fill="#cbd5e1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="20" font-weight="500">Multimodal Assistive Vision Studio</text>
   <text x="74" y="192" fill="#94a3b8" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="15">Real-time scene intelligence, confidence-gated hybrid OCR, spatial hazard radar, and dual-mode voice narration.</text>
 
   <!-- Feature Pills -->

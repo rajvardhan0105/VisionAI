@@ -634,10 +634,31 @@ def build_ui() -> gr.Blocks:
         <div class="vai-studio-header">
             <div class="vai-brand-row">
                 <div class="vai-logo-mark" aria-hidden="true">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M2 12C4.5 7.5 8 5.25 12 5.25C16 5.25 19.5 7.5 22 12C19.5 16.5 16 18.75 12 18.75C8 18.75 4.5 16.5 2 12Z" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                        <circle cx="12" cy="12" r="3.4" stroke="#a5b4fc" stroke-width="1.8"/>
-                        <circle cx="12" cy="12" r="1.3" fill="#22d3ee"/>
+                    <svg width="32" height="32" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="hdrVaiTop" x1="14" y1="36" x2="106" y2="56" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#ea580c"/>
+                                <stop offset="48%" stop-color="#f59e0b"/>
+                                <stop offset="100%" stop-color="#fde047"/>
+                            </linearGradient>
+                            <linearGradient id="hdrVaiBot" x1="14" y1="64" x2="106" y2="84" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#fde047"/>
+                                <stop offset="52%" stop-color="#f59e0b"/>
+                                <stop offset="100%" stop-color="#ea580c"/>
+                            </linearGradient>
+                            <linearGradient id="hdrVaiEye" x1="36" y1="48" x2="84" y2="72" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#f97316"/>
+                                <stop offset="50%" stop-color="#fbbf24"/>
+                                <stop offset="100%" stop-color="#fde047"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M12 46 L60 15 L108 46 L108 55 L96 63 L85 55 L95 48 L60 26 L26 48 Z" fill="url(#hdrVaiTop)" stroke="url(#hdrVaiTop)" stroke-width="2" stroke-linejoin="round"/>
+                        <path d="M108 74 L60 105 L12 74 L12 65 L24 57 L35 65 L25 72 L60 94 L94 72 Z" fill="url(#hdrVaiBot)" stroke="url(#hdrVaiBot)" stroke-width="2" stroke-linejoin="round"/>
+                        <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="none" stroke="#0d1527" stroke-width="7.5" stroke-linejoin="round"/>
+                        <path d="M27 60 L60 39 L93 60 L60 81 Z" fill="url(#hdrVaiEye)" stroke="url(#hdrVaiEye)" stroke-width="1.8" stroke-linejoin="round"/>
+                        <path d="M42 60 L60 48.5 L78 60 L60 71.5 Z" fill="#0d1527"/>
+                        <circle cx="60" cy="60" r="6.2" fill="url(#hdrVaiEye)"/>
+                        <circle cx="60" cy="60" r="2.6" fill="#0d1527"/>
                     </svg>
                 </div>
                 <div class="vai-brand-block">
@@ -1148,6 +1169,7 @@ if __name__ == "__main__":
             f"({DEVICE.upper()} | {len(TASKS)} Tasks | {len(VOICE_MAP)} Voices)...",
             flush=True,
         )
+        favicon_path = str(_APP_ROOT / "docs" / "assets" / "favicon.png")
         demo.launch(
             server_name=CONFIG.DEFAULT_SERVER_NAME,
             server_port=launch_port,
@@ -1155,7 +1177,7 @@ if __name__ == "__main__":
             share=CONFIG.SHARE,
             debug=CONFIG.DEBUG,
             show_error=True,
-            favicon_path=None,
+            favicon_path=favicon_path if os.path.exists(favicon_path) else None,
             head=HEAD_SCRIPTS,
             css=CSS,
             theme=build_visionai_theme(),
