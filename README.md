@@ -126,7 +126,7 @@ cp .env.example .env
 | `GRADIO_SERVER_NAME` | `127.0.0.1` | Bind host (`127.0.0.1` is required locally for browser webcam/mic access) |
 | `GRADIO_SERVER_PORT` | `7860` | Preferred local port (auto-scans ahead if busy) |
 | `GRADIO_SHARE` | `false` | Create a temporary public Gradio share link |
-| `GRADIO_DEBUG` | `false` | Enable verbose Gradio debug mode |
+| `GRADIO_DEBUG` | `0` | Set to `1` to enable verbose Gradio debug mode |
 | `DEVICE_OVERRIDE` | auto | Force `cpu`, `cuda`, or `mps` |
 | `VISION_MODEL` | `microsoft/Florence-2-base` | Hugging Face vision-language backbone |
 | `CAPTURE_INTERVAL` | `3.0` | Realtime webcam sampling interval in seconds |

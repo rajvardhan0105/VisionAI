@@ -47,9 +47,10 @@ visionai_report_*.html
 *.pt
 *.pth
 
-# Temp audio files
+# Temp audio & recorded demo video files
 *.mp3
 *.wav
+*.mp4
 
 # Local-only private documents (excluded from repository)
 VisionAI_Software_Engineering_Report.md
