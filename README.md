@@ -15,6 +15,7 @@ short_description: Multimodal assistive vision studio with scene intelligence, h
   <img src="docs/assets/banner.svg" alt="VisionAI — Multimodal Assistive Vision Studio" width="100%" />
 
   <p>
+    <a href="https://rajvardhan0105.github.io/VisionAI/"><img src="https://img.shields.io/badge/Website-GitHub%20Pages-22D3EE?logo=githubpages&logoColor=white" alt="GitHub Pages" /></a>
     <a href="https://github.com/rajvardhan0105/VisionAI/actions/workflows/ci.yml"><img src="https://github.com/rajvardhan0105/VisionAI/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
     <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+" />
     <img src="https://img.shields.io/badge/Gradio-6.x-FF7C00?logo=gradio&logoColor=white" alt="Gradio 6" />
@@ -24,6 +25,7 @@ short_description: Multimodal assistive vision studio with scene intelligence, h
   </p>
 
   <p>
+    <a href="https://rajvardhan0105.github.io/VisionAI/">Live Site</a> &middot;
     <a href="#overview">Overview</a> &middot;
     <a href="#visual-preview">Preview</a> &middot;
     <a href="#features">Features</a> &middot;
