@@ -686,8 +686,27 @@ ARCHITECTURE_SVG_HTML = """
 """
 
 HEAD_SCRIPTS = r"""
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cdefs%3E%3ClinearGradient id='t' x1='14' y1='36' x2='106' y2='56' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%230284c7'/%3E%3Cstop offset='48%25' stop-color='%2322d3ee'/%3E%3Cstop offset='100%25' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='14' y1='64' x2='106' y2='84' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%23818cf8'/%3E%3Cstop offset='52%25' stop-color='%2322d3ee'/%3E%3Cstop offset='100%25' stop-color='%230284c7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='156' height='156' rx='34' fill='%23091224' stroke='%2322d3ee' stroke-width='4'/%3E%3Cg transform='translate(20 20)'%3E%3Cpath d='M12 46 L60 15 L108 46 L108 55 L96 63 L85 55 L95 48 L60 26 L26 48 Z' fill='url(%23t)'/%3E%3Cpath d='M108 74 L60 105 L12 74 L12 65 L24 57 L35 65 L25 72 L60 94 L94 72 Z' fill='url(%23b)'/%3E%3Cpath d='M27 60 L60 39 L93 60 L60 81 Z' fill='none' stroke='%23091224' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M27 60 L60 39 L93 60 L60 81 Z' fill='url(%23t)'/%3E%3Cpath d='M42 60 L60 48.5 L78 60 L60 71.5 Z' fill='%23091224'/%3E%3Ccircle cx='60' cy='60' r='6.2' fill='%2322d3ee'/%3E%3Ccircle cx='60' cy='60' r='2.6' fill='%23091224'/%3E%3C/g%3E%3C/svg%3E" />
 <script>
 (function() {
+    // Enforce VisionAI blue hexagon-eye favicon over Gradio's default orange favicon
+    var vaiFavicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cdefs%3E%3ClinearGradient id='t' x1='14' y1='36' x2='106' y2='56' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%230284c7'/%3E%3Cstop offset='48%25' stop-color='%2322d3ee'/%3E%3Cstop offset='100%25' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='14' y1='64' x2='106' y2='84' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%23818cf8'/%3E%3Cstop offset='52%25' stop-color='%2322d3ee'/%3E%3Cstop offset='100%25' stop-color='%230284c7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='156' height='156' rx='34' fill='%23091224' stroke='%2322d3ee' stroke-width='4'/%3E%3Cg transform='translate(20 20)'%3E%3Cpath d='M12 46 L60 15 L108 46 L108 55 L96 63 L85 55 L95 48 L60 26 L26 48 Z' fill='url(%23t)'/%3E%3Cpath d='M108 74 L60 105 L12 74 L12 65 L24 57 L35 65 L25 72 L60 94 L94 72 Z' fill='url(%23b)'/%3E%3Cpath d='M27 60 L60 39 L93 60 L60 81 Z' fill='none' stroke='%23091224' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M27 60 L60 39 L93 60 L60 81 Z' fill='url(%23t)'/%3E%3Cpath d='M42 60 L60 48.5 L78 60 L60 71.5 Z' fill='%23091224'/%3E%3Ccircle cx='60' cy='60' r='6.2' fill='%2322d3ee'/%3E%3Ccircle cx='60' cy='60' r='2.6' fill='%23091224'/%3E%3C/g%3E%3C/svg%3E";
+    function applyVaiFavicon() {
+        try {
+            var existing = document.querySelectorAll("link[rel*='icon']");
+            existing.forEach(function(el) { if (el.href !== vaiFavicon) el.parentNode.removeChild(el); });
+            if (!document.querySelector("link[rel='icon'][href^='data:image/svg+xml']")) {
+                var link = document.createElement('link');
+                link.rel = 'icon';
+                link.type = 'image/svg+xml';
+                link.href = vaiFavicon;
+                document.head.appendChild(link);
+            }
+        } catch(e) {}
+    }
+    applyVaiFavicon();
+    setTimeout(applyVaiFavicon, 250);
+    setTimeout(applyVaiFavicon, 1200);
     console.log("[VisionAI] Initializing Voice Assistant & Accessibility Engine...");
 
     window.voiceAssistantActive = false;

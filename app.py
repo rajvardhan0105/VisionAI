@@ -1169,7 +1169,9 @@ if __name__ == "__main__":
             f"({DEVICE.upper()} | {len(TASKS)} Tasks | {len(VOICE_MAP)} Voices)...",
             flush=True,
         )
-        favicon_path = str(_APP_ROOT / "docs" / "assets" / "favicon.png")
+        favicon_path = str(_APP_ROOT / "docs" / "assets" / "favicon.ico")
+        if not os.path.exists(favicon_path):
+            favicon_path = str(_APP_ROOT / "docs" / "assets" / "favicon.png")
         demo.launch(
             server_name=CONFIG.DEFAULT_SERVER_NAME,
             server_port=launch_port,
